@@ -18,7 +18,7 @@ Here on the DFR Software team, very few people have any kind of background knowl
 
 ## Before you get started
 
-When it comes to learning any language or technology, I always recommend that you go ahead and give yourself an end goal of what you want to accomplish before starting anything. For example if you want to learn [Python](https://www.python.org/), then you could give yourself the goal of wanting to make your own local webserver. From that goal learning how to build it with your own research, or knowledge you carry from elsewhere, will allow you to learn how different parts of the [Python](https://www.python.org/) language interact, along with also actively learning how to problem solve, instead of simply following a tutorial that tells you everything to do.
+When it comes to learning any language or technology, I always recommend that you go ahead and give yourself an end goal of what you want to accomplish before starting anything. For example if you want to learn [Python](https://www.python.org/), then you could give yourself the goal of wanting to make your own local webserver. From that goal learning how to build it with your own research, or knowledge you carry from elsewhere, will allow you to learn how different parts of the [Python](https://www.python.org/) language interact, along with also actively learning how to problem solve. Instead of simply following a tutorial that tells you everything to do.
 
 
 ## Getting started
@@ -27,9 +27,9 @@ When it comes to learning any language or technology, I always recommend that yo
 
 If you're truly brand new to programming at all, then you've likely never heard of what an Integrated Development Environment (IDE) is, and that's all good. 
 
-When most CS/SE students come to UTD, they are presented with an online IDE like [OnlineGDB](https://www.onlinegdb.com/online_c++_compiler), and while this does suit the needs of any class here on campus, there should never be a time when you rely on and online IDE for any kind of "large scale" development, or for that matter almost ever... It's best practice to avoid using any online IDEs, primarily from a usability standpoint, but also because a local IDE, such as [VS Code](https://code.visualstudio.com/), has many more useful features when developing anything.
+When most CS/SE students come to UTD, they are presented with an online IDE like [OnlineGDB](https://www.onlinegdb.com/online_c++_compiler) through their classes, and while this does suit the needs of most class here on campus, there should never be a time when you rely on an online IDE for any kind of "large scale" development, or really ever... It's best practice to avoid using any online IDEs, primarily from a usability standpoint, but also because a local IDE, such as [VS Code](https://code.visualstudio.com/), has many more useful features when developing anything.
 
-Something worth considering, is there is a **VAST** variety of IDEs, and not all of them are created equal. In essence this means that it's kind of personal preference as to what your preferred environment is, and as such below will be a list of the most commonly used IDEs for all kinds of development. (Note, there are many IDEs that are specialized in a specific language, or type of development, but for the sake of this write-up I will only be focusing on lightweight IDEs that work with "any" language.)
+Something worth considering, is there is a **VAST** variety of IDEs, and not all of them are created equal. In essence this means that it's kind of personal preference as to what your favorite environment is, and as such below will be a list of the most commonly used IDEs for all kinds of development. (Note, there are many IDEs that are specialized in a specific language, or type of development, but for the sake of this write-up I will only be focusing on lightweight IDEs that work with "any" language.)
 
 
 (Below list taken from [Awesome-IDEs](https://github.com/zeelsheladiya/Awesome-IDEs). I highly recommend checking this list out if you want a larger more specified list of IDEs.)
@@ -61,7 +61,7 @@ Once you have selected a version, find the installer for your specific operating
 
 Again assuming you are on a Windows operating system, open the installer with administrative permissions, and once open make sure to tick the `Add python.exe to PATH` check box at the bottom of the installer before clicking "Install Now".
 
-After the installer completes, you can check if you now have [Python](https://www.python.org/) available by opening your terminal of choice and typing the command `python --version`, at which point you should see the console display a string of text that states your installed [Python](https://www.python.org/) version (If on Windows you can open your terminal by pressing your Windows key + R, then within the box that appears typing `cmd` and clicking `OK`. Once you have your terminal open.)
+After the installer completes, you can check if you have [Python](https://www.python.org/) available by opening your terminal of choice and typing the command `python --version`, at which point you should see the console display a string of text that states your installed [Python](https://www.python.org/) version (If on Windows you can open your terminal by pressing your Windows key + R, then within the box that appears typing `cmd` and clicking `OK`.)
 
 ## What now?
 
