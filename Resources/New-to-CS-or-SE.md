@@ -6,6 +6,15 @@ Hey, seeing as you clicked this you presumably have little to no experience in t
 
 Here on the DFR Software team, very few people have any kind of background knowledge with most of the technologies that we utilize on a daily basis when they enter the club, and that's 100% normal. For most, any kind of formal education up until college lacks any form of "computer education," despite using them almost every day. So suffice to say, you're not alone, and hopefully with the help of this onboarding, and your own willingness to learn (this really is the most important thing you need), you'll be a contributing member of the team in no time!
 
+## Table of Contents
+
+- [New to CS/SE](#new-to-csse)
+  - [Table of Contents](#table-of-contents)
+  - [Before you get started](#before-you-get-started)
+  - [Getting started](#getting-started)
+    - [Choosing an IDE](#choosing-an-ide)
+    - [Downloading and Installing Python](#downloading-and-installing-python)
+  - [What now?](#what-now)
 
 ## Before you get started
 
@@ -13,10 +22,6 @@ When it comes to learning any language or technology, I always recommend that yo
 
 
 ## Getting started
-
-### Table of Contents
-
-- [Table of Contents](#table-of-contents)
 
 ### Choosing an IDE
 
@@ -58,6 +63,6 @@ Again assuming you are on a Windows operating system, open the installer with ad
 
 After the installer completes, you can check if you now have [Python](https://www.python.org/) available by opening your terminal of choice and typing the command `python --version`, at which point you should see the console display a string of text that states your installed [Python](https://www.python.org/) version (If on Windows you can open your terminal by pressing your Windows key + R, then within the box that appears typing `cmd` and clicking `OK`. Once you have your terminal open.)
 
-### What now?
+## What now?
 
 After you have selected an IDE, and successfully installed [Python](https://www.python.org/), you're good to continue onto where everyone else would start! You can do this by revisiting the [Resources](Resources) page, checking the sidebar, or just by clicking [here](Learning-Python).
