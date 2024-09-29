@@ -4,6 +4,11 @@ Hey, welcome to the "renovated" onboarding for the [Dallas Formula Racing](https
 This wiki is currently a **WIP** project that does not reflect all of the resources or projects within DFR at this moment in time, and as such should not be treated as the be all and end all of information regarding our internal systems.
 
 # Table of Contents
+Although this TOC is still maintained, it is highly recommended that you use the sidebar to navigate through the onboarding process.
+
+- [Rundown](#rundown)
+- [Table of Contents](#table-of-contents)
+- [Introduction](#introduction)
 
 
 # Introduction
