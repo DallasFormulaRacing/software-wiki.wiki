@@ -12,8 +12,7 @@ Although you personally may have other skills to offer to DFR Software that are 
 
 **(This table of contents is ordered from most to least importance.)**
 
-- [Resources](Resources)
-  - [New to CS/SE](New-to-CS-or-SE) 
-  - [Learning Python](Learning-Python)
-  - [Learning Git/Github](Learning-Git)
-  - [Learning Docker](Learning-Docker)
+- [New to CS/SE](New-to-CS-or-SE)
+- [Learning Python](Learning-Python)
+- [Learning Git/Github](Learning-Git)
+- [Learning Docker](Learning-Docker)
