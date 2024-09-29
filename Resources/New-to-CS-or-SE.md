@@ -8,3 +8,28 @@ Here on the DFR Software team, very few people have any kind of background knowl
 ## Before you get started
 
 When it comes to learning any language or technology, I always recommend that you go ahead and give yourself an end goal of what you want to accomplish before starting anything. For example if you want to learn python, then you could give yourself the goal of wanting to make your own local webserver. From that goal learning how to build it with your own research, or knowledge you carry from elsewhere, will allow you to learn how different parts of the Python language interact, along with also actively learning how to problem solve, instead of simply following a tutorial that tells you everything to do.
+
+
+## Getting started
+
+### Table of Contents
+
+- [Table of Contents](#table-of-contents)
+
+### Choosing an IDE
+
+If you're truly brand new to programming at all, then you've likely never heard of what an Integrated Development Environment (IDE) is, and that's all good. 
+
+When most CS/SE students come to UTD, they are presented with an online IDE like [OnlineGDB](https://www.onlinegdb.com/online_c++_compiler), and while this does suit the needs of any class here on campus, there should never be a time when you rely on and online IDE for any kind of "large scale" development, or for that matter almost ever... It's best practice to avoid using any online IDEs, primarily from a usability standpoint, but also because a local IDE, such as VS Code, has many more useful features when developing anything.
+
+Something worth considering, is there is a **VAST** variety of IDEs, and not all of them are created equal. In essence this means that it's kind of personal preference as to what your preferred environment is, and as such below will be a list of the most commonly used IDEs for all kinds of development. (Note, there are many IDEs that are specialized in a specific language, or type of development, but for the sake of this write-up I will only be focusing on lightweight IDEs that work with "any" language.)
+
+
+(Below list taken from [Awesome-IDEs](https://github.com/zeelsheladiya/Awesome-IDEs). I highly recommend checking this list out if you want a larger more specified list of IDEs.)
+| Name | Description | Links | System Support | Fees |
+| ---- | ----------------------------- | --- | --- | --- |
+| <img src="Resources/Icons/vscode.png" alt="icon" width=15 height=15> Visual Studio Code | A highly customizable code editor with a wide range of extensions for various languages and frameworks. | [Offical Website](https://code.visualstudio.com/) </br> [Guthub](https://github.com/microsoft/vscode) |  `Mac` `Windows` `Linux` `Online` `Chrome OS`| Free, Proprietary, Open-Source |
+| <img src="Resources/Icons/kdevelop.png" alt="icon" width=20 height=20> KDevelop | A cross-platform IDE for C, C++, Python, QML/JavaScript and PHP | [Official Website](https://apps.kde.org/kdevelop/) </br> [Github](https://github.com/KDE/kdevelop) | `Windows` `Linux` `KDE` | Free, Open-Source |
+| <img src="Resources/Icons/IntelliJ_IDEA.png" alt="icon" width=15 height=15> IntelliJ IDEA | A powerful Java IDE with advanced coding assistance and tools for web and enterprise development. | [Official Website](https://www.jetbrains.com/idea/) </br> [Guthub](https://github.com/JetBrains/intellij-community)  | `Mac` `Windows` `Linux` | Paid, Proprietary, Freemium, Open-Source |
+| <img src="Resources/Icons/Eclipse.png" alt="icon" width=15 height=15> Eclipse | A versatile IDE is known for its Java development capabilities and extensive plugin ecosystem. | [Official Website](https://www.eclipse.org/) | `Mac` `Windows` `Linux` `BSD` | Free, Open-Source |
+| <img src="Resources/Icons/visual_studio.png" alt="icon" width=20 height=20> Microsoft Visual Studio | An integrated development environment for various programming languages, including C++, C#, and more. | [Official Website](https://visualstudio.microsoft.com/) | `Mac` `Windows` `Online` `.NET Framework` | Free, Paid, Proprietary |
