@@ -1,4 +1,6 @@
-## Learning Git
+[<-- Back to Resources](Resources)
+
+# Learning Git
 
 Outside of its use within DFR, [Git](https://git-scm.com/) is probably one of if not the most critical single piece of technology for collaborative workflows. It is essentially **imparative** that you at least understand how to use basic `Git` commands such as `CHECKOUT, CLONE, COMMIT, PUSH, & PULL`.
 

@@ -1,3 +1,5 @@
+[<-- Back to Resources](Resources)
+
 # Learning Python
 
 The [Python](https://www.python.org/) language is the **CORE** of all the software within DFR. It is critical that you are at the very least willing to learn the language, as otherwise your participation within the DFR Software team will be **highly limited**.
