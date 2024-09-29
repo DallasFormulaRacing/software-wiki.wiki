@@ -1,5 +1,7 @@
+Table of Contents
+
 - [Home](Home)
-- [Resources](Resources)
+- Resources
   - [Learning Git](#learning-git)
   - [Learning Python](#learning-python)
   - [Docker](#docker)

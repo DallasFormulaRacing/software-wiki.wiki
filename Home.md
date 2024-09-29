@@ -5,10 +5,11 @@ This wiki is currently a **WIP** project that does not reflect all of the resour
 
 # Table of Contents
 Although this TOC is still maintained, it is highly recommended that you use the sidebar to navigate through the onboarding process.
-
-- [Rundown](#rundown)
-- [Table of Contents](#table-of-contents)
-- [Introduction](#introduction)
+- [Home](Home)
+- [Resources](Resources)
+  - [Learning Git](#learning-git)
+  - [Learning Python](#learning-python)
+  - [Docker](#docker)
 
 
 # Introduction
